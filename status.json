@@ -1,10 +1,8 @@
 {
- "today": "2026-12-18",
- "data_date": "2026-12-18",
- "expected": "2026-12-18",
- "built_at": "2026-12-18T21:57:10",
- "stale": false,
- "source": "static",
- "html_mtime": "2026-12-18T21:57:10",
- "index_exists": true
+  "version": "v2.0-naval-darwin",
+  "updated": "2026-12-19 15:31",
+  "cn_darwin_count": 30,
+  "cn_buy_count": 11,
+  "us_darwin_count": 34,
+  "us_buy_count": 14
 }
